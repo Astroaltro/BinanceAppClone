@@ -1,0 +1,25 @@
+share-files/
+├── backend/
+│   ├── package.json
+│   ├── server.js
+│   ├── routes/
+│   │   └── fileRoutes.js
+│   ├── middleware/
+│   │   └── upload.js
+│   └── uploads/
+├── frontend/
+│   ├── package.json
+│   ├── public/
+│   ├── src/
+│   │   ├── App.tsx
+│   │   ├── components/
+│   │   │   ├── FileUpload.tsx
+│   │   │   ├── FileList.tsx
+│   │   │   └── FileCard.tsx
+│   │   ├── services/
+│   │   │   └── api.ts
+│   │   ├── types/
+│   │   │   └── index.ts
+│   │   └── index.tsx
+│   └── tsconfig.json
+└── README.md
