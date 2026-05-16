@@ -1,247 +1,186 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-body {
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  min-height: 100vh;
-}
-
-.App {
-  min-height: 100vh;
+/* Container and Layout */
+.binance-container {
   display: flex;
-  flex-direction: column;
+  justify-content: center;
+  background-color: #000;
+  min-height: 100vh;
 }
 
+.binance-layout {
+  width: 100%;
+  max-width: 430px;
+  background-color: #181A20 !important;
+  position: relative;
+  min-height: 100vh;
+}
+
+.binance-content {
+  padding: 12px 16px;
+  padding-bottom: 100px;
+}
+
+/* Header */
 .app-header {
-  background: rgba(255, 255, 255, 0.95);
-  padding: 2rem;
-  text-align: center;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-}
-
-.app-header h1 {
-  font-size: 2.5rem;
-  color: #667eea;
-  margin-bottom: 0.5rem;
-}
-
-.app-header p {
-  color: #666;
-  font-size: 1.1rem;
-}
-
-.app-main {
-  flex: 1;
-  max-width: 1200px;
-  width: 100%;
-  margin: 2rem auto;
-  padding: 0 1rem;
-}
-
-.upload-section,
-.files-section {
-  background: white;
-  border-radius: 12px;
-  padding: 2rem;
-  margin-bottom: 2rem;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-}
-
-.file-upload-container {
-  width: 100%;
-}
-
-.upload-area {
-  border: 3px dashed #667eea;
-  border-radius: 12px;
-  padding: 3rem 2rem;
-  text-align: center;
-  cursor: pointer;
-  transition: all 0.3s ease;
-  background: #f8f9ff;
-}
-
-.upload-area:hover,
-.upload-area.dragging {
-  border-color: #764ba2;
-  background: #f0f2ff;
-  transform: translateY(-2px);
-}
-
-.upload-icon {
-  font-size: 4rem;
-  margin-bottom: 1rem;
-}
-
-.upload-area p {
-  font-size: 1.2rem;
-  color: #333;
-  margin-bottom: 0.5rem;
-}
-
-.upload-area small {
-  color: #999;
-}
-
-.upload-progress {
-  margin-top: 1rem;
-}
-
-.progress-bar {
-  width: 100%;
-  height: 20px;
-  background: #e0e0e0;
-  border-radius: 10px;
-  overflow: hidden;
-  margin-bottom: 0.5rem;
-}
-
-.progress-fill {
-  height: 100%;
-  background: linear-gradient(90deg, #667eea, #764ba2);
-  transition: width 0.3s ease;
-}
-
-.upload-success {
-  color: #4caf50;
-  font-size: 1.2rem;
-  font-weight: bold;
-}
-
-.error-message {
-  background: #ffebee;
-  color: #c62828;
-  padding: 1rem;
-  border-radius: 8px;
-  margin-top: 1rem;
-  text-align: center;
-}
-
-.file-list h2 {
-  color: #333;
-  margin-bottom: 1.5rem;
-  font-size: 1.8rem;
-}
-
-.file-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-  gap: 1.5rem;
-}
-
-.file-card {
-  background: #f8f9ff;
-  border: 2px solid #e0e0e0;
-  border-radius: 12px;
-  padding: 1.5rem;
   display: flex;
+  justify-content: space-between;
   align-items: center;
-  gap: 1rem;
-  transition: all 0.3s ease;
+  margin-bottom: 20px;
 }
 
-.file-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
-  border-color: #667eea;
+.binance-logo {
+  width: 30px;
+  height: 30px;
+  background-color: #FCD535;
+  border-radius: 6px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
-.file-icon {
-  font-size: 3rem;
-  min-width: 60px;
-  text-align: center;
+.logo-diamond {
+  width: 12px;
+  height: 12px;
+  background-color: #181A20;
+  transform: rotate(45deg);
 }
 
-.file-info {
-  flex: 1;
+/* Balance Section */
+.balance-section {
+  margin-bottom: 20px;
 }
 
-.file-name {
-  font-size: 1rem;
-  color: #333;
-  margin-bottom: 0.25rem;
-  word-break: break-word;
+.balance-label {
+  color: #848E9C;
+  font-size: 13px;
 }
 
-.file-extension {
-  color: #667eea;
-  font-size: 0.85rem;
+.balance-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.balance-amount {
+  color: #EAECEF !important;
+  margin: 0 !important;
+  font-size: 32px !important;
+  font-weight: bold !important;
+}
+
+.add-funds-btn {
+  background-color: #FCD535 !important;
+  border-color: #FCD535 !important;
+  color: #181A20 !important;
+  font-weight: 600 !important;
+  border-radius: 8px !important;
+}
+
+/* Market List */
+.market-list-item {
+  padding: 14px 0 !important;
+  border-bottom: 1px solid #2B3139 !important;
+}
+
+.coin-title {
+  color: #EAECEF;
+  font-size: 16px;
   font-weight: 600;
-  margin-bottom: 0.25rem;
 }
 
-.file-size {
-  color: #666;
-  font-size: 0.9rem;
-  margin-bottom: 0.25rem;
+.coin-sub {
+  color: #848E9C;
+  font-size: 12px;
 }
 
-.file-date {
-  color: #999;
-  font-size: 0.8rem;
+.price-col {
+  text-align: right;
 }
 
-.file-actions {
+.percent-change {
+  color: #F6465D;
+  font-size: 16px;
+  font-weight: 500;
+  display: block;
+}
+
+.fiat-price {
+  color: #848E9C;
+  font-size: 12px;
+}
+
+/* Navigation */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  max-width: 430px;
+  background-color: #181A20;
+  border-top: 1px solid #2B3139;
+  display: flex;
+  justify-content: space-around;
+  padding: 8px 0 24px 0;
+  z-index: 100;
+}
+
+.nav-item {
   display: flex;
   flex-direction: column;
-  gap: 0.5rem;
-}
-
-.btn-download,
-.btn-delete {
-  background: none;
-  border: none;
-  font-size: 1.5rem;
+  align-items: center;
+  flex: 1;
   cursor: pointer;
-  padding: 0.5rem;
-  border-radius: 8px;
-  transition: all 0.2s ease;
 }
 
-.btn-download:hover {
-  background: #e3f2fd;
-  transform: scale(1.1);
+.nav-text {
+  font-size: 10px;
+  margin-top: 4px;
 }
 
-.btn-delete:hover {
-  background: #ffebee;
-  transform: scale(1.1);
+.trade-btn-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  flex: 1;
+  cursor: pointer;
 }
 
-.loading,
-.no-files {
+.trade-hexagon {
+  position: absolute;
+  top: -20px;
+  width: 46px;
+  height: 46px;
+  background-color: #EAECEF;
+  transform: rotate(45deg);
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+/* ... keep previous styles ... */
+
+.view-container {
+  min-height: 50vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.trade-modal-content {
   text-align: center;
-  padding: 3rem;
-  color: #666;
-  font-size: 1.2rem;
+  padding: 20px 0;
 }
 
-.app-footer {
-  background: rgba(255, 255, 255, 0.95);
-  padding: 1.5rem;
-  text-align: center;
-  color: #666;
-  margin-top: auto;
+.trade-input-group {
+  margin: 20px 0;
+  text-align: left;
 }
 
-@media (max-width: 768px) {
-  .app-header h1 {
-    font-size: 2rem;
-  }
+.nav-item.active .anticon, 
+.nav-item.active .nav-text {
+  color: #EAECEF !important;
+}
 
-  .file-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .upload-area {
-    padding: 2rem 1rem;
-  }
+.nav-item .anticon, 
+.nav-item .nav-text {
+  color: #848E9C;
+  transition: color 0.3s;
 }
